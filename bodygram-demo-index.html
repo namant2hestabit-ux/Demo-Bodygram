@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  <title>Bodygram Mobile Demo</title>
+  <link rel="stylesheet" href="Bodygram-demo-styles.css">
+
+  <!-- Bodygram iframe support SDK -->
+  <script src="https://platform.bodygram.com/sdk.js"></script>
+</head>
+
+<body>
+  <header class="app-header">
+    <h2>Bodygram Demo</h2>
+    <p>Mobile-first front + side capture + full Bodygram scan</p>
+  </header>
+
+  <main class="container">
+    <div class="camera-box">
+      <video id="preview" autoplay playsinline></video>
+      <div class="guide"><span id="guideText">Capture Front Photo</span></div>
+    </div>
+
+    <div class="controls">
+      <button id="switchCamera" class="btn ghost">Switch Camera</button>
+      <button id="captureBtn" class="btn primary">Capture</button>
+    </div>
+
+    <div id="thumbs" class="thumbs"></div>
+
+    <button id="startScan" class="btn fullwidth">Start Full Bodygram Scan</button>
+
+    <!-- SCANFLOW CONTAINER -->
+    <div id="scanContainer" style="width:100vw; height:100vh;"></div>
+  </main>
+
+  <script src="Bodygram-demo-script.js"></script>
+</body>
+</html>
